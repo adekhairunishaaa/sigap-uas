@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sigap</string>
+    <string name="app_tagline">Siap dan tanggap menghadapi bencana</string>
+    <string name="channel_reminder">Pengingat Sigap</string>
+
+    <!-- Navigasi -->
+    <string name="nav_supplies">Tas Siaga</string>
+    <string name="nav_quake">Gempa</string>
+    <string name="nav_sos">SOS</string>
+    <string name="nav_profile">Profil</string>
+    <string name="title_detail">Detail Perlengkapan</string>
+    <string name="title_add">Tambah Perlengkapan</string>
+    <string name="title_edit">Edit Perlengkapan</string>
+
+    <!-- Umum -->
+    <string name="cancel">Batal</string>
+    <string name="save">Simpan</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Hapus</string>
+    <string name="close">Tutup</string>
+    <string name="retry">Coba lagi</string>
+    <string name="call">Telepon</string>
+    <string name="dash">-</string>
+    <string name="action_add">Tambah</string>
+    <string name="open_map">Buka di Peta</string>
+
+    <!-- Auth -->
+    <string name="login_title">Masuk</string>
+    <string name="register_title">Buat Akun</string>
+    <string name="action_login">Masuk</string>
+    <string name="action_register">Daftar</string>
+    <string name="action_logout">Keluar</string>
+    <string name="switch_to_register">Belum punya akun? Daftar</string>
+    <string name="switch_to_login">Sudah punya akun? Masuk</string>
+    <string name="forgot_password">Lupa kata sandi?</string>
+    <string name="reset_sent">Tautan atur ulang kata sandi telah dikirim ke email Anda.</string>
+    <string name="field_name">Nama lengkap</string>
+    <string name="field_email">Email</string>
+    <string name="field_password">Kata sandi</string>
+    <string name="field_confirm">Ulangi kata sandi</string>
+    <string name="logout_title">Keluar dari akun?</string>
+    <string name="logout_message">Anda perlu masuk lagi untuk mengakses data tas siaga.</string>
+
+    <!-- Validasi -->
+    <string name="val_required">Kolom ini wajib diisi</string>
+    <string name="val_name">Nama minimal 2 karakter</string>
+    <string name="val_email">Format email tidak valid</string>
+    <string name="val_password_len">Kata sandi minimal 6 karakter</string>
+    <string name="val_password_match">Kata sandi tidak sama</string>
+    <string name="val_category">Pilih kategori</string>
+    <string name="val_quantity">Isi jumlah antara 1 sampai 9999</string>
+    <string name="val_phone">Nomor tidak valid (8-15 digit, boleh diawali +)</string>
+
+    <!-- Pesan error -->
+    <string name="err_generic">Terjadi kesalahan. Silakan coba lagi.</string>
+    <string name="err_network">Tidak ada koneksi internet. Periksa jaringan Anda lalu coba lagi.</string>
+    <string name="err_server">Server sedang bermasalah. Coba lagi beberapa saat lagi.</string>
+    <string name="err_invalid_credentials">Email atau kata sandi salah.</string>
+    <string name="err_email_used">Email ini sudah terdaftar. Silakan masuk.</string>
+    <string name="err_weak_password">Kata sandi terlalu lemah. Gunakan minimal 6 karakter.</string>
+    <string name="err_too_many">Terlalu banyak percobaan. Coba lagi nanti.</string>
+    <string name="err_permission">Anda tidak punya izin untuk mengakses data ini.</string>
+    <string name="err_session">Sesi berakhir. Silakan masuk kembali.</string>
+    <string name="err_no_app">Tidak ada aplikasi yang bisa membuka aksi ini.</string>
+
+    <!-- Kategori -->
+    <string name="cat_food">Air dan Makanan</string>
+    <string name="cat_medical">Obat dan P3K</string>
+    <string name="cat_power">Penerangan dan Daya</string>
+    <string name="cat_docs">Dokumen dan Uang</string>
+    <string name="cat_clothing">Pakaian dan Perlindungan</string>
+    <string name="cat_other">Lainnya</string>
+
+    <!-- Tas siaga -->
+    <string name="search_hint">Cari nama atau lokasi simpan</string>
+    <string name="sort_expiry">Kedaluwarsa terdekat</string>
+    <string name="empty_supplies">Tas siaga masih kosong.\nKetuk Tambah untuk mulai mendata perlengkapan.</string>
+    <string name="no_results">Tidak ada perlengkapan yang cocok dengan pencarian.</string>
+    <string name="readiness_format">Skor Kesiapan: %1$d%%</string>
+    <string name="readiness_missing">Belum lengkap: %1$s</string>
+    <string name="readiness_complete">Semua kategori inti sudah terpenuhi. Pertahankan!</string>
+    <string name="checkup_button">Sudah dicek</string>
+    <string name="checkup_never">Belum pernah dicek</string>
+    <string name="checkup_last">Terakhir dicek: %1$s (diingatkan tiap %2$d hari)</string>
+    <string name="checkup_done">Dicatat. Pengingat berikutnya 3 bulan lagi.</string>
+    <string name="qty_format">%1$d %2$s</string>
+    <string name="expiry_none">Tanpa kedaluwarsa</string>
+    <string name="expiry_expired">Kedaluwarsa</string>
+    <string name="expiry_soon">Segera kedaluwarsa</string>
+    <string name="expiry_ok">Aman</string>
+    <string name="expiry_detail_expired">%1$s (sudah lewat %2$d hari)</string>
+    <string name="expiry_detail_left">%1$s (%2$d hari lagi)</string>
+    <string name="field_item_name">Nama perlengkapan</string>
+    <string name="field_category">Kategori</string>
+    <string name="field_quantity">Jumlah</string>
+    <string name="field_unit">Satuan (botol, pcs, ...)</string>
+    <string name="field_expiry">Tanggal kedaluwarsa</string>
+    <string name="expiry_helper">Kosongkan jika tidak ada</string>
+    <string name="clear_date">Hapus tanggal</string>
+    <string name="field_location">Lokasi penyimpanan</string>
+    <string name="field_notes">Catatan</string>
+    <string name="field_added">Ditambahkan</string>
+    <string name="delete_title">Hapus data?</string>
+    <string name="delete_message">Hapus \"%1$s\"? Tindakan ini tidak dapat dibatalkan.</string>
+
+    <!-- Gempa -->
+    <string name="quake_felt_tab">Dirasakan</string>
+    <string name="quake_recent_tab">Magnitudo 5.0+</string>
+    <string name="quake_empty">Belum ada data gempa.</string>
+    <string name="quake_time">%1$s · %2$s</string>
+    <string name="quake_depth">Kedalaman: %1$s</string>
+    <string name="quake_mag_full">Magnitudo: %1$s</string>
+    <string name="quake_coord">Koordinat: %1$s</string>
+    <string name="quake_felt">Dirasakan: %1$s</string>
+
+    <!-- SOS -->
+    <string name="sos_button">SOS</string>
+    <string name="sos_hint">Mengirim lokasi GPS Anda ke kontak darurat lewat SMS atau aplikasi lain.</string>
+    <string name="sos_send_title">Kirim SOS lewat</string>
+    <string name="sos_via_sms">SMS ke semua kontak darurat</string>
+    <string name="sos_via_share">Bagikan lewat aplikasi lain (WhatsApp dll.)</string>
+    <string name="sos_message_loc">SOS! %1$s butuh bantuan. Lokasi saya: %2$s</string>
+    <string name="sos_message_noloc">SOS! %1$s butuh bantuan. (Lokasi tidak tersedia)</string>
+    <string name="sos_permission_denied">Izin lokasi ditolak. SOS dikirim tanpa lokasi.</string>
+    <string name="sos_no_location">Lokasi belum didapat. Pastikan GPS aktif.</string>
+    <string name="sos_no_contacts">Belum ada kontak darurat. Tambahkan dulu.</string>
+    <string name="emergency_numbers">Nomor darurat</string>
+    <string name="num_sar">SAR 115</string>
+    <string name="num_bnpb">BNPB 117</string>
+    <string name="num_ambulance">Ambulans 119</string>
+    <string name="num_fire">Pemadam 113</string>
+    <string name="num_police">Polisi 110</string>
+    <string name="emergency_contacts">Kontak darurat keluarga</string>
+    <string name="empty_contacts">Belum ada kontak darurat.</string>
+    <string name="contact_add">Tambah kontak</string>
+    <string name="contact_edit">Edit kontak</string>
+    <string name="contact_sub">%1$s · %2$s</string>
+    <string name="field_phone">Nomor telepon</string>
+    <string name="field_relation">Hubungan (ibu, kakak, ...)</string>
+    <string name="shake_switch">Deteksi guncangan kuat</string>
+    <string name="shake_info">Saat layar SOS terbuka, guncangan kuat akan memicu pertanyaan keselamatan.</string>
+    <string name="shake_unavailable">Perangkat ini tidak memiliki sensor akselerometer.</string>
+    <string name="shake_title">Guncangan kuat terdeteksi</string>
+    <string name="shake_message">Apakah Anda baik-baik saja? Anda bisa langsung mengirim SOS.</string>
+    <string name="shake_safe">Saya aman</string>
+    <string name="shake_sos">Kirim SOS</string>
+
+    <!-- Profil -->
+    <string name="reminder_switch">Pengingat harian</string>
+    <string name="reminder_info">Mengingatkan perlengkapan yang akan kedaluwarsa dan cek tas siaga tiap 3 bulan.</string>
+    <string name="reminder_test">Uji pengingat sekarang</string>
+    <string name="reminder_test_started">Pengecekan dijalankan. Notifikasi muncul jika ada yang perlu diingatkan.</string>
+    <string name="theme_title">Tema</string>
+    <string name="theme_system">Sistem</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="version_format">Sigap versi %1$s</string>
+
+    <!-- Notifikasi -->
+    <string name="notif_expiry_title">Perlengkapan hampir kedaluwarsa</string>
+    <string name="notif_expiry_text">%1$d perlengkapan hampir atau sudah kedaluwarsa: %2$s</string>
+    <string name="notif_checkup_title">Waktunya cek tas siaga</string>
+    <string name="notif_checkup_text">Sudah 3 bulan sejak pengecekan terakhir. Periksa isi, jumlah, dan kedaluwarsa tas siaga Anda.</string>
+</resources>
