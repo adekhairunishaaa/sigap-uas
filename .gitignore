@@ -14,3 +14,4 @@ keystore.properties
 *.keystore
 app/google-services.json
 app/release/
+docs/PANDUAN_UAS.md
