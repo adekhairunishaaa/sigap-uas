@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/supplyListFragment">
+
+    <fragment
+        android:id="@+id/supplyListFragment"
+        android:name="com.sigap.app.ui.supply.SupplyListFragment"
+        android:label="@string/nav_supplies" />
+
+    <fragment
+        android:id="@+id/supplyDetailFragment"
+        android:name="com.sigap.app.ui.supply.SupplyDetailFragment"
+        android:label="@string/title_detail">
+        <argument android:name="itemId" app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/supplyFormFragment"
+        android:name="com.sigap.app.ui.supply.SupplyFormFragment"
+        android:label="@string/title_add">
+        <argument android:name="itemId" app:argType="string" android:defaultValue="" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/quakeFragment"
+        android:name="com.sigap.app.ui.quake.QuakeFragment"
+        android:label="@string/nav_quake" />
+
+    <fragment
+        android:id="@+id/sosFragment"
+        android:name="com.sigap.app.ui.sos.SosFragment"
+        android:label="@string/nav_sos" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.sigap.app.ui.profile.ProfileFragment"
+        android:label="@string/nav_profile" />
+</navigation>
