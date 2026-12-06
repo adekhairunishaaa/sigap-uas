@@ -47,7 +47,9 @@ class MainActivity : AppCompatActivity() {
             val bars = insets.getInsets(
                 WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout()
             )
-            v.setPadding(bars.left, bars.top, bars.right, bars.bottom)
+            v.setPadding(bars.left, 0, bars.right, 0)
+            b.appBar.setPadding(0, bars.top, 0, 0)
+            b.bottomNav.setPadding(0, 0, 0, bars.bottom)
             WindowInsetsCompat.CONSUMED
         }
 

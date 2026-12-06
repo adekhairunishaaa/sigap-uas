@@ -28,6 +28,20 @@ class SupplyAdapter(private val onClick: (SupplyItem) -> Unit) :
         h.b.tvCategory.setText(Category.fromKey(item.category).label)
         h.b.tvQty.text = ctx.getString(R.string.qty_format, item.quantity, item.unit)
         h.b.tvLocation.text = item.location
+        val (iconRes, tintRes) = when (Category.fromKey(item.category)) {
+            Category.FOOD ->
+                if (Regex("""\b(air|minum|minuman|galon|mineral|water|susu|teh|kopi|jus|sirup|sari)\b""", RegexOption.IGNORE_CASE).containsMatchIn(item.name))
+                    R.drawable.ic_cat_water to R.color.cat_water
+                else R.drawable.ic_cat_food to R.color.cat_food
+            Category.MEDICAL -> R.drawable.ic_cat_medical to R.color.cat_medical
+            Category.POWER -> R.drawable.ic_cat_power to R.color.cat_power
+            Category.DOCS -> R.drawable.ic_cat_docs to R.color.cat_docs
+            Category.CLOTHING -> R.drawable.ic_cat_clothing to R.color.cat_clothing
+            Category.OTHER -> R.drawable.ic_cat_other to R.color.cat_other
+        }
+        h.b.ivCategory.setImageResource(iconRes)
+        h.b.ivCategory.imageTintList =
+            android.content.res.ColorStateList.valueOf(ContextCompat.getColor(ctx, tintRes))
         bindExpiry(h, item)
         h.itemView.setOnClickListener { onClick(item) }
     }

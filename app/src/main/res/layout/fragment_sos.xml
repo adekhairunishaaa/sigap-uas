@@ -14,16 +14,39 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content">
 
-            <Button
+            <View
+                android:layout_width="220dp"
+                android:layout_height="220dp"
+                android:layout_gravity="center_horizontal"
+                android:alpha="0.12"
+                android:background="@drawable/bg_circle_soft"
+                android:backgroundTint="@color/sos_red" />
+
+            <View
+                android:layout_width="190dp"
+                android:layout_height="190dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="15dp"
+                android:alpha="0.22"
+                android:background="@drawable/bg_circle_soft"
+                android:backgroundTint="@color/sos_red" />
+
+            <com.google.android.material.button.MaterialButton
                 android:id="@+id/btn_sos"
                 android:layout_width="160dp"
                 android:layout_height="160dp"
                 android:layout_gravity="center_horizontal"
-                android:background="@drawable/bg_sos"
+                android:layout_marginTop="30dp"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:padding="0dp"
                 android:text="@string/sos_button"
                 android:textColor="@android:color/white"
                 android:textSize="28sp"
-                android:textStyle="bold" />
+                android:textStyle="bold"
+                app:backgroundTint="#D50000"
+                app:cornerRadius="80dp"
+                app:elevation="6dp" />
 
             <com.google.android.material.progressindicator.CircularProgressIndicator
                 android:id="@+id/progress_sos"
@@ -31,6 +54,7 @@
                 android:layout_height="wrap_content"
                 android:layout_gravity="center"
                 android:indeterminate="true"
+                app:indicatorColor="@color/white"
                 android:visibility="gone" />
         </FrameLayout>
 

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema "Biru Siaga" -->
+    <color name="md_primary">#0F4C81</color>
+    <color name="md_on_primary">#FFFFFF</color>
+    <color name="md_primary_container">#D6E6F7</color>
+    <color name="md_on_primary_container">#0A2A4A</color>
+    <color name="md_secondary">#0E9AA7</color>
+    <color name="md_on_secondary">#FFFFFF</color>
+    <color name="md_secondary_container">#CDEFF2</color>
+    <color name="md_on_secondary_container">#00363B</color>
+    <color name="md_background">#F3F7FB</color>
+    <color name="md_surface">#FFFFFF</color>
+    <color name="md_surface_variant">#E3ECF5</color>
+    <color name="md_on_surface">#14212E</color>
+    <color name="md_on_surface_variant">#4A5B6B</color>
+    <color name="md_outline">#8497A8</color>
+    <color name="md_error">#BA1A1A</color>
+    <color name="grad_start">#0F4C81</color>
+    <color name="grad_end">#0E9AA7</color>
+
+    <color name="status_ok">#2E7D32</color>
+    <color name="status_warn">#B26A00</color>
+    <color name="status_bad">#C62828</color>
+    <color name="status_neutral">#546E7A</color>
+    <color name="status_text">#FFFFFF</color>
+
+    <color name="sos_red">#E53935</color>
+    <color name="sos_red_light">#FF6B5E</color>
+
+    <!-- Warna kategori -->
+    <color name="cat_food">#0E9AA7</color>
+    <color name="cat_medical">#E5484D</color>
+    <color name="cat_power">#E39B0B</color>
+    <color name="cat_docs">#4F6BD8</color>
+    <color name="cat_clothing">#8250C4</color>
+    <color name="cat_other">#607D8B</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="white_25">#40FFFFFF</color>
+    <color name="ic_launcher_background">#0F4C81</color>
+    <color name="cat_water">#1E88E5</color>
+</resources>

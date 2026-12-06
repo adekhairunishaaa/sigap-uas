@@ -65,6 +65,7 @@ dependencies {
     implementation("androidx.navigation:navigation-fragment-ktx:2.8.5")
     implementation("androidx.navigation:navigation-ui-ktx:2.8.5")
     implementation("androidx.work:work-runtime-ktx:2.9.1")
+    implementation("androidx.core:core-splashscreen:1.0.1")
 
     // Firebase (Auth + Firestore)
     implementation(platform("com.google.firebase:firebase-bom:33.5.1"))

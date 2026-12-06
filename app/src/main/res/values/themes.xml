@@ -1,5 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <style name="ShapeAppearance.Sigap.Small" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">14dp</item>
+    </style>
+    <style name="ShapeAppearance.Sigap.Medium" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+    <style name="ShapeAppearance.Sigap.Large" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
+
     <style name="Theme.Sigap" parent="Theme.Material3.DayNight.NoActionBar">
         <item name="colorPrimary">@color/md_primary</item>
         <item name="colorOnPrimary">@color/md_on_primary</item>
@@ -7,16 +20,33 @@
         <item name="colorOnPrimaryContainer">@color/md_on_primary_container</item>
         <item name="colorSecondary">@color/md_secondary</item>
         <item name="colorOnSecondary">@color/md_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/md_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/md_on_secondary_container</item>
+        <item name="colorSurfaceVariant">@color/md_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/md_on_surface_variant</item>
+        <item name="colorOutline">@color/md_outline</item>
         <item name="colorError">@color/md_error</item>
         <item name="android:colorBackground">@color/md_background</item>
         <item name="colorSurface">@color/md_surface</item>
         <item name="colorOnSurface">@color/md_on_surface</item>
         <item name="colorOnBackground">@color/md_on_surface</item>
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.Sigap.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.Sigap.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.Sigap.Large</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:navigationBarColor">@android:color/transparent</item>
-        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightStatusBar">false</item>
     </style>
+
+    <!-- Splash screen (dipakai LoginActivity saat app dibuka) -->
+    <style name="Theme.Sigap.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/grad_start</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_icon</item>
+        <item name="postSplashScreenTheme">@style/Theme.Sigap</item>
+    </style>
+
     <style name="Widget.Sigap.Text.Title" parent="">
         <item name="android:textAppearance">?attr/textAppearanceTitleMedium</item>
+        <item name="android:textStyle">bold</item>
     </style>
 </resources>

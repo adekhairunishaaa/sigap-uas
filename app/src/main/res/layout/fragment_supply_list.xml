@@ -10,6 +10,9 @@
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_margin="12dp"
+        app:cardBackgroundColor="@color/grad_start"
+        app:cardCornerRadius="28dp"
+        app:cardElevation="0dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent">
@@ -17,11 +20,14 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:background="@drawable/bg_header_card"
             android:orientation="vertical"
-            android:padding="12dp">
+            android:padding="18dp">
 
             <TextView
                 android:id="@+id/tv_readiness"
+                android:textColor="@color/white"
+                android:textStyle="bold"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/readiness_format"
@@ -31,14 +37,19 @@
                 android:id="@+id/progress_readiness"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="6dp"
-                android:max="100" />
+                android:layout_marginTop="8dp"
+                android:max="100"
+                app:indicatorColor="@color/white"
+                app:trackColor="@color/white_25"
+                app:trackCornerRadius="6dp"
+                app:trackThickness="10dp" />
 
             <TextView
                 android:id="@+id/tv_readiness_hint"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="6dp"
+                android:layout_marginTop="8dp"
+                android:textColor="@color/white_70"
                 android:textAppearance="?attr/textAppearanceBodySmall" />
 
             <LinearLayout
@@ -53,11 +64,14 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
+                    android:textColor="@color/white_70"
                     android:textAppearance="?attr/textAppearanceBodySmall" />
 
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/btn_checkup"
                     style="@style/Widget.Material3.Button.TonalButton"
+                    android:backgroundTint="@color/white"
+                    android:textColor="@color/grad_start"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/checkup_button" />
@@ -71,6 +85,8 @@
         android:layout_height="wrap_content"
         android:layout_marginStart="12dp"
         android:layout_marginEnd="12dp"
+        android:layout_marginTop="2dp"
+        android:background="@drawable/bg_search"
         app:iconifiedByDefault="false"
         app:queryHint="@string/search_hint"
         app:layout_constraintEnd_toEndOf="parent"
@@ -122,6 +138,7 @@
         android:paddingTop="4dp"
         android:paddingEnd="12dp"
         android:paddingBottom="88dp"
+        android:layoutAnimation="@anim/layout_fall_down"
         app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
@@ -153,11 +170,10 @@
         app:layout_constraintTop_toTopOf="@id/rv_supplies">
 
         <ImageView
-            android:layout_width="64dp"
-            android:layout_height="64dp"
+            android:layout_width="140dp"
+            android:layout_height="140dp"
             android:importantForAccessibility="no"
-            android:src="@drawable/ic_inventory"
-            app:tint="?attr/colorOutline" />
+            android:src="@drawable/ic_empty_backpack" />
 
         <TextView
             android:id="@+id/tv_empty"
